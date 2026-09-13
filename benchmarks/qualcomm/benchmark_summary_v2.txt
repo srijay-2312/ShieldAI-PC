@@ -1,0 +1,50 @@
+ShieldAI PC - Snapdragon X Elite V2 Benchmark
+
+Model:
+DistilBERT Phishing Classifier V2
+
+Target Device:
+Snapdragon X Elite CRD
+
+Compute Unit:
+NPU
+
+Estimated Inference Time:
+3380 microseconds
+≈ 3.38 milliseconds
+
+Estimated Inference Peak Memory:
+165093376 bytes
+≈ 157.4 MiB
+
+First Load Time:
+6177403 microseconds
+≈ 6.18 seconds
+
+Warm Load Time:
+766208 microseconds
+≈ 0.77 seconds
+
+Validation Accuracy:
+99.00%
+
+Validation Precision:
+99.37%
+
+Validation Recall:
+98.63%
+
+Validation F1 Score:
+99.00%
+
+Uploaded Model ID:
+mq2krrzjq
+
+Compile Job ID:
+jgdde2d6g
+
+Compiled Model ID:
+mqkz96gxq
+
+Profile Job ID:
+j5wl24lzp

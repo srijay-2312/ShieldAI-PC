@@ -1,0 +1,14 @@
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+joblib
+torch==2.14.0
+transformers==4.57.6
+onnx==1.22.0
+onnxruntime==1.23.2
+PySide6==6.11.2
+datasets
+accelerate
+optimum
+optimum-onnx
+qai-hub==0.55.0

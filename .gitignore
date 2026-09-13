@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+snapdragon-ai/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Model training checkpoints
+checkpoint-*/
+models/distilbert-training/
+models/distilbert-training-v2/
+
+# Local temporary project files
+project_structure.txt
+
+# Environment / secret files
+.env
+*.env
+
+# Local PyTorch training model
+models/distilbert-phishing-v2/
