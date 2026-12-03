@@ -1035,3 +1035,8 @@ Snapdragon NPU deployment validation
 into one desktop cybersecurity assistant.
 
 
+
+
+## Evaluation notes
+
+See [docs/EVALUATION.md](docs/EVALUATION.md) for the training split details, metric interpretation, limitations of the current manual sanity checks, and the status of the legacy external-evaluation script. Reported model metrics should be treated as preliminary until independently reproduced on a deduplicated, untouched test set.
